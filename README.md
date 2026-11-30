@@ -42,4 +42,4 @@ Générale arbitre de la Yuque de Xianzhou, Yao Guang transforme la science aust
 Membre des Dix Cœurs de pierre de la Corporation pour la Paix Interastrale, Pearl apporte une sérénité aquatique et une lucidité rare au cœur des jeux de pouvoir galactiques. Première Intellitron à siéger à ce rang, elle privilégie l'harmonie et la préservation des cultures là où d'autres ne voient que des chiffres ou des paris. Face au tourbillon imprévisible de l'Allégresse, elle incarne le calme au centre de la vague : une observatrice posée qui accueille les caprices du destin avec élégance et sang-froid.
 
 
-![croquis du  perso ](img\croquis-acceuil.png)
+![croquis du  perso ](img/croquis-acceuil.png)
