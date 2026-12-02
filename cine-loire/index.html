@@ -90,24 +90,32 @@
       <h2>Réserver</h2>
       <!-- À toi 3 et 4 -->
       <form action="/reserver" method="post">
-        <label for="nom">Nom</label>
-        <input type="text" id="nom" name="nom">
+        <label for="nom" >Nom</label>
+        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
 
         <label for="email">E-mail</label>
-        <input type="email" id="email" name="email">
+        <input type="email" id="email" name="email" placeholder="Votre e-mail" required>
 
         <label for="date">Date</label>
-        <input type="date" id="date" name="date">
+        <input type="date" id="date" name="date" required>
 
         <label for="places">Nombre de places</label>
-        <input type="number" id="places" name="places">
-        
-        
+        <input type="number" id="places" name="places" placeholder="Nombre de places" required>
+
+
         <label for="message">Message</label>
-        <input type="textarea" id="message" name="message">
+        <textarea id="message" name="message" rows="4" required></textarea><br>
+        
+        <input type="checkbox" id="newsletter" name="newsletter">
+        <label for="newsletter">Recevoir le programme</label>
+        <input type="radio" id="Tarif" name="tarif" value="Tarif" >
+        <label for="Tarif"> Plein</label>
+        <input type="radio" id="TarifEtudiant" name="tarif" value="TarifEtudiant">
+        <label for="TarifEtudiant">Tarif étudiant</label>
 
       </form>
       <button type="submit">Réserver</button>
+
     </section>
 
     <aside id="faq">
