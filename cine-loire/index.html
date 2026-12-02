@@ -59,24 +59,28 @@
       <!-- À toi 2 -->
       <table>
         <caption>Tarifs du Ciné Loire</caption>
-        <th scope="col">Public</th>
-        <th scope="col">Quand ?</th>
-        <th scope="col">Prix</th>
+        <thead>
+          <tr>
+            <th scope="col">Public</th>
+            <th scope="col">Quand ?</th>
+            <th scope="col">Prix</th>
+          </tr>
+        </thead>
         <tbody> 
         <tr>
           <th scope="row">Plein tarif</th>
           <td>Tous les jours</td>
-          <td span class="prix">9 €</td>
+          <td><span class="prix">9 €</span></td>
         </tr>
         <tr>
           <th scope="row">Étudiant</th>
           <td>Du lundi au jeudi</td>
-          <td span class="prix">5 €</td>
+          <td><span class="prix">5 €</span></td>
         </tr>
         <tr>
           <th scope="row">Moins de 14 ans</th>
           <td>Tous les jours</td>
-          <td span class="prix">4,50 €</td>
+          <td><span class="prix">4,50 €</span></td>
         </tr>
         </tbody>
       </table>
@@ -86,18 +90,24 @@
       <h2>Réserver</h2>
       <!-- À toi 3 et 4 -->
       <form action="/reserver" method="post">
-        Nom
+        <label for="nom">Nom</label>
         <input type="text" id="nom" name="nom">
-        E-mail
-        <input type="text" id="email" name="email">
-        Date
-        <input type="text" id="date" name="date">
-        Nombre de places
-        <input type="text" id="places" name="places">
-        Message
-        <input type="text" id="message" name="message">
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email">
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date">
+
+        <label for="places">Nombre de places</label>
+        <input type="number" id="places" name="places">
+        
+        
+        <label for="message">Message</label>
+        <input type="textarea" id="message" name="message">
+
       </form>
-      <button>Réserver</button>
+      <button type="submit">Réserver</button>
     </section>
 
     <aside id="faq">
