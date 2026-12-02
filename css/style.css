@@ -4,5 +4,6 @@ header {
   position: sticky; top: 0; z-index: 10;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 12px; padding: 14px 6%;
-  background: var(--noir); color: #000000;
+  background: var(--noir) url("img/banderol.webp") center / cover no-repeat;
+  color: #ffffff;
 }
