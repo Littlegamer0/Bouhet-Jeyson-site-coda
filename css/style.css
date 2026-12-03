@@ -1,12 +1,17 @@
-header {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("img/banderol.webp");
+body > header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 50px 6%;
+  background-color: var(--noir);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("../img/banderol.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  min-height: 360px;
-  padding: 24px;
   color: #ffffff;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
 }
