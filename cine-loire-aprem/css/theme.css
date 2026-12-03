@@ -32,7 +32,7 @@ body > header {
   position: sticky; top: 0; z-index: 10;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 12px; padding: 14px 6%;
-  background: var(--noir); color: #fff;
+  background: var(--noir); color: #ffffff;
 }
 body > header p { margin: 0; font-size: 1.4rem; font-weight: 800; letter-spacing: .5px; }
 body > header strong { color: var(--jaune); }
@@ -45,7 +45,7 @@ nav a:hover { background: var(--jaune); color: var(--noir); }
 
 /* ---------- Contenu principal ---------- */
 main { max-width: 1000px; margin: 0 auto; padding: 24px 5% 48px; }
-h1 { font-size: 2.2rem; margin: 10px 0 20px; }
+h1 { font-size: 2.2rem; margin: 10px 0 20px; color: #4B00EB }
 h1::after { content: ""; display: block; width: 70px; height: 6px; margin-top: 8px; background: var(--jaune); border-radius: 3px; }
 h2 { font-size: 1.6rem; margin: 0 0 16px; }
 main > section { margin: 48px 0; }

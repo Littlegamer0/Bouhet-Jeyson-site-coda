@@ -1,3 +1,9 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
 body > header {
   position: sticky;
   top: 0;
@@ -13,5 +19,13 @@ body > header {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  color: #ffffff;
+  font-weight;
+  color: #ebebe5;   text-shadow:
+    -1px -1px 0 black,
+     1px -1px 0 black,
+    -1px  1px 0 rgb(0, 0, 0),
+     1px  1px 0 black;
 }
+h1 { font-size: 2.2rem; margin: 10px 0 20px; }
+
+.perso  {display: inline-flex;}
