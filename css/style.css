@@ -1,4 +1,5 @@
 html,
+/*-- sert pour le banderol */
 body {
   margin: 0;
   padding: 0;
@@ -20,12 +21,57 @@ body > header {
   background-position: center;
   background-repeat: no-repeat;
   font-weight;
-  color: #ebebe5;   text-shadow:
+  color: #ffffff;   text-shadow:
     -1px -1px 0 black,
      1px -1px 0 black,
     -1px  1px 0 rgb(0, 0, 0),
      1px  1px 0 black;
 }
-h1 { font-size: 2.2rem; margin: 10px 0 20px; }
+
+body > h1 { font-size: 2.2rem; margin: 10px 0 20px; }
 
 .perso  {display: inline-flex;}
+main {
+margin: 0;
+padding: 1px 0;
+background-color :rgb(130, 1, 1);
+
+background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)) ,url(../img/fond\ du\ site.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+;
+
+}
+
+footer {
+  margin-top: 0;
+  padding: 1px 0;
+  background-color: #000000;
+}
+
+#dps {
+  
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  padding: 25px;
+       radial-gradient(
+            ellipse at 50% 120%,
+            rgba(255, 91, 35, 0.35),
+            transparent 65%
+        ),
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(180, 25, 55, 0.4),
+            transparent 45%
+        );
+
+
+    border: 1px solid rgba(216, 184, 54, 0.35);
+    box-shadow:
+        0 8px 25px rgba(148, 1, 1, 0.4),
+        inset 0 0 35px rgba(139, 13, 29, 0.2);
+
+    color: #f6ca9e;
+}
