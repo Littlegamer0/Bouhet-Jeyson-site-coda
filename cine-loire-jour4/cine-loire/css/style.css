@@ -24,6 +24,9 @@ body {
      - une police sans empattement : font-family: Arial, sans-serif;
      - un fond gris très clair : #F4F4F6
      - un texte presque noir : #111111 */
+  background-color :#F4F4F6;
+  color :#111111;
+  font-family: Arial,sans-serif;
 }
 
 img { max-width: 100%; display: block; }
@@ -37,6 +40,9 @@ body > header {
   /* À TOI 2 ★ : le header
      - fond noir : #111111
      - texte blanc : #FFFFFF */
+  background-color: #111111;
+  color: #FFFFFF
+  ;
 }
 body > header p { margin: 0; font-size: 1.4rem; font-weight: 800; letter-spacing: .5px; }
 body > header strong {
@@ -47,6 +53,8 @@ nav ul {
   /* À TOI 4 ★★ : le menu sur une seule ligne
      - range les liens côte à côte avec display: flex;
      - un espace de 6px entre eux avec gap */
+  display: flex;
+  gap: 6px;
 }
 nav a {
   display: block; padding: 6px 14px; border-radius: 999px;
@@ -81,6 +89,8 @@ main > section { margin: 48px 0; }
   /* À TOI 5 ★★ : les films côte à côte
      - display: flex; sur ce parent
      - un espace de 20px entre les cartes avec gap */
+  display : flex;
+  gap :  20px;
 }
 .carte { flex: 1; min-width: 220px; } /* déjà écrit : chaque carte prend une part égale */
 .carte {
@@ -90,6 +100,9 @@ main > section { margin: 48px 0; }
      - fond blanc : #FFFFFF
      - coins arrondis de 14px : border-radius
      - 16px d'espace intérieur en bas : padding-bottom */
+  color :#FFFFFF;
+  border-radius : 14px;
+  padding-bottom : 16px;
 }
 .carte:hover { transform: translateY(-6px); }
 .carte img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
@@ -105,6 +118,10 @@ main > section { margin: 48px 0; }
      - fond violet : #4B00EB
      - texte blanc, en gras : font-weight: bold;
      - coins très arrondis, en pastille : border-radius: 999px; */
+  background-color: #4B00EB;
+  color:#FFFFFF;
+  border-radius: 999px;
+
 }
 .prix {
   display: inline-block; padding: 2px 10px;
@@ -112,6 +129,9 @@ main > section { margin: 48px 0; }
      - fond jaune : #DDF849
      - texte noir, en gras
      - coins arrondis de 8px */
+  background-color: #DDF849;
+  color:#111111;
+  font-weight :bold;
 }
 .bouton {
   display: inline-block; padding: 12px 24px;
@@ -119,6 +139,9 @@ main > section { margin: 48px 0; }
      - fond jaune, texte noir, en gras
      - forme de pastille : border-radius: 999px;
      - pas de soulignement : text-decoration: none; */
+  background-color: #DDF849;
+  border-radius: 999px;
+  text-decoration: none;
 }
 .bouton:hover { background: #fff; }
 
@@ -127,6 +150,8 @@ table { width: 100%; border-collapse: collapse; background: #fff; border-radius:
 caption { text-align: left; font-weight: 700; padding: 0 0 10px; color: var(--gris); }
 thead th {
   /* BONUS A : l'en-tête du tableau des tarifs en violet (#4B00EB), texte blanc */
+background-color: #4B00EB;
+color: #FFFFFF;
 }
 th, td { padding: 12px 16px; text-align: left; }
 tbody tr:nth-child(even) { background: #F1EDFF; }
@@ -159,6 +184,9 @@ aside {
   /* BONUS B : l'encadré « Le saviez-vous ? »
      - fond jaune (#DDF849), coins arrondis de 14px
      - une épaisse barre violette à gauche : border-left: 8px solid #4B00EB; */
+  background-color: #DDF849;
+  border-radius: 14px;
+  border-left:8px solid #4B00EB;
 }
 aside h2 { margin-bottom: 4px; }
 
