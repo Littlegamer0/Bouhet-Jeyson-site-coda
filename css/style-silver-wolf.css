@@ -6,6 +6,16 @@ body {
   width: 100%;
 }
 body > header {
+  background-image: linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),url("../img/banderol-sw.png");;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  justify-content: space-between;
+  padding: 50px 6%;
+  gap: 10px;
+  flex-wrap: wrap;
+  display: flex;
+  top: 0;
 
 }
 
@@ -13,7 +23,13 @@ body > h1 { font-size: 2.2rem; margin: 10px 0 20px; }
 
 .perso  {display: inline-flex;}
 main {
-
+  background-image:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),url("../img/interface-silver-wolf.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 1px 0;
 }
 
 
