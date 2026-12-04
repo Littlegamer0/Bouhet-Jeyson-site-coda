@@ -85,7 +85,12 @@ text-align: center;
         inset 0 0 35px rgba(6, 175, 175, 0.2);
 
     color: #06cbed;
-text-align: center;
+
+}
+#capacité ul {
+  display: block;       /* Annule le flex horizontal du menu */
+  list-style: disc;    
+  padding-left: 20px;
 }
 
 #equipement {
@@ -112,8 +117,14 @@ text-align: center;
         inset 0 0 35px rgba(6, 175, 175, 0.2);
 
     color: #06cbed;
-text-align: center;
+text-align: left;
 }
+#equipement h2{
+  text-align: center;
+}
+
+
+
 
 
 
@@ -183,6 +194,7 @@ text-align: center;
         inset 0 0 35px rgba(6, 175, 175, 0.2);
 
     color: #06cbed;
+    text-align: center;
 }
 
 
@@ -192,25 +204,26 @@ text-align: center;
 
 
 /* Menu mini box */
-ul {
+#menu ul {
   list-style: none;
   padding: 0;
-  margin: 0;
+  margin: 0 auto;
   width: 200px; 
   display : flex;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 
-li {
+#menu li {
   margin-bottom: 10px;
 
 }
 
-li a {
+#menu li a {
   display: block;             
   text-decoration: none;       
-  color: #f5d0a9;              
+  color: #06cbed;              
   background-color: rgba(255, 255, 255, 0.08); 
   padding: 10px 15px;          /* Espace intérieur pour l'effet bouton */
   border-radius: 6px;          
@@ -219,7 +232,7 @@ li a {
 }
 
 
-li a:hover {
+#menu li a:hover {
   background-color: rgba(245, 208, 169, 0.25);
   color: #ffffff;
   transform: translateX(5px);  /* Léger décalage vers la droite */
