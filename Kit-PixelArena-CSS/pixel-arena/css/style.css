@@ -1,0 +1,27 @@
+/* =====================================================
+   style.css : la feuille de style de Pixel Arena
+   Tu écris tout ici, atelier après atelier.
+   ===================================================== */
+body{
+margin: 0;
+background-color: #0E0B1F;
+font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+color: #F2F0FF
+}
+
+.entete, .pied {
+   background-color: #070512;
+}
+
+a {
+   color: #00E5FF
+}
+
+.logo {font-size: 24px;
+   font-weight: bold;
+   color: #FF3D8B
+}
+
+img {
+   max-width: 100%;
+}

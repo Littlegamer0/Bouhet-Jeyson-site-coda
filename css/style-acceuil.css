@@ -16,14 +16,14 @@ body > header {
   gap: 10px;
   padding: 50px 6%;
   background-color: var(--noir);
-  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("../img/banderol.jpg");
+  background-image: linear-gradient(rgba(3, 3, 3, 0.35), rgba(0, 0, 0, 0.35)), url("../img/banderol.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   font-weight;
   color: #ffffff;   text-shadow:
     -1px -1px 0 black,
-     1px -1px 0 black,
+     1px -1px 0 rgb(0, 0, 0),
     -1px  1px 0 rgb(0, 0, 0),
      1px  1px 0 black;
 }
