@@ -16,12 +16,12 @@ body > header {
   flex-wrap: wrap;
   display: flex;
   top: 0;
-
+  color: white;
+  
 }
 
 body > h1 { font-size: 2.2rem; margin: 10px 0 20px; }
 
-.perso  {display: inline-flex;}
 main {
   background-image:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),url("../img/interface-silver-wolf.png");
   background-position: center;
@@ -31,6 +31,35 @@ main {
   margin: 0;
   padding: 1px 0;
 }
+
+
+#description{
+  margin: 10px 10px 10px 10px ;
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  padding: 25px;
+       radial-gradient(
+            ellipse at 50% 120%,
+            rgba(255, 91, 35, 0.35),
+            transparent 65%
+        ),
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(180, 25, 55, 0.4),
+            transparent 45%
+        );
+
+
+    border: 1px solid rgba(41, 38, 141, 0.35);
+    box-shadow:
+        0 8px 25px rgba(4, 226, 204, 0.922),
+        inset 0 0 35px rgba(6, 175, 175, 0.2);
+
+    color: #06cbed;
+text-align: center;
+}
+
 
 
 
@@ -69,13 +98,42 @@ main {
         );
 
 
-    border: 1px solid rgba(216, 184, 54, 0.35);
+    border: 1px solid rgba(41, 38, 141, 0.35);
     box-shadow:
         0 8px 25px rgba(148, 1, 1, 0.4),
         inset 0 0 35px rgba(139, 13, 29, 0.2);
 
     color: #f6ca9e;
 }
+
+#menu {
+  margin: 10px 10px 10px 10px ;
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  padding: 25px;
+       radial-gradient(
+            ellipse at 50% 120%,
+            rgba(255, 91, 35, 0.35),
+            transparent 65%
+        ),
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(180, 25, 55, 0.4),
+            transparent 45%
+        );
+
+
+    border: 1px solid rgba(216, 184, 54, 0.35);
+    box-shadow:
+        0 8px 25px rgba(148, 1, 1, 0.4),
+        inset 0 0 35px rgba(139, 13, 29, 0.2);
+
+    color: #f6ca9e;
+text-align: center;
+}
+
+
 
 
 
@@ -137,4 +195,5 @@ footer a:hover{
   color: #ffffff;
   transform: translateX(5px);  
 }
+
 

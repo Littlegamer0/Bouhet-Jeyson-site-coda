@@ -12,6 +12,9 @@ color: #F2F0FF;
 .entete, .pied {
    background-color: #070512;
    padding: 10px 30px;
+   display : flex;
+   justify-content: space-between;
+   align-items: center;
 }
 
 a {
@@ -70,13 +73,48 @@ main{
    font-weight: bold;
    text-decoration:none;
 }
-.menu,.reseaux{
+.menu{
    list-style: none;
    padding: 0;
+   display: flex;
+   gap: 24px;
+
 }
+
+.reseaux{
+   list-style: none;
+   padding: 0;
+   display: flex;
+   gap: 16px;
+
+
+
+}
+
+
 
 .menu a{
    color: white;
    text-decoration: none;
 }
 
+.grille{
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   gap: 20px;
+}
+
+
+.tournois{
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 20px;
+   margin-top: 40px;
+}
+.bloc{
+   background-color: #1B1638;
+   padding: 16px;
+   border-radius: 10px;
+   border-left : 6px solid pink;
+   
+}
