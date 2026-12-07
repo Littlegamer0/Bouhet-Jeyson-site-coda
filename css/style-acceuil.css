@@ -221,24 +221,18 @@ footer a:hover{
 }
 
 @media (max-width: 767px) {
-    body > header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 0px 6%;
-  background-color: var(--noir);
-  background-image: linear-gradient(rgba(3, 3, 3, 0.35), rgba(0, 0, 0, 0.35)), url("../img/banderol.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-    }
-  h1{
+  body > header {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
+    padding: 20px 6%;
+  }
+
+  body > header h1 {
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
   }
 }
 
