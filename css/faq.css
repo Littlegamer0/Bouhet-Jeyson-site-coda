@@ -1,19 +1,30 @@
+
+
+
+
+
+
+
 body{
-    background-image: linear-gradient(rgba(0,0,0,0.85),rgba(0,0,0,0.85)), url(../img/sparxie-rick-roll.gif);
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    justify-content: space-between;
     margin: 0;
     padding: 0;
     width: 100%;
 }
 
 header {
-    color: white
+  color: rgb(5, 5, 5);
+  background-color: gray;
+  padding: 10px;
+    
 }
 main {
-    color: white
+    color: white;
+    background-image: linear-gradient(rgba(0,0,0,0.85),rgba(0,0,0,0.85)), url(../img/sparxie-rick-roll.gif);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: space-between;
+    padding: 200px;
 }
 
 

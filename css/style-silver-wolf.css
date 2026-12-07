@@ -124,8 +124,9 @@ text-align: left;
 }
 
 
-
-
+#choix:focus-visible {
+  outline: 2px solid rgb(228, 29, 29);
+}
 
 
 #equipe{
