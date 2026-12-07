@@ -234,6 +234,11 @@ footer a:hover{
     text-align: center;
     margin: 10px 0;
   }
+  footer {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
 }
 
     
