@@ -224,3 +224,34 @@ footer a:hover{
   color: #ffffff;
   transform: translateX(5px);  
 }
+
+@media (max-width: 767px) {
+  main {
+    padding: 40px 16px;
+  }
+
+  #menu {
+    margin: 10px;
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  #menu ul {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #menu li a {
+    text-align: center;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  footer a {
+    text-align: center;
+  }
+}
