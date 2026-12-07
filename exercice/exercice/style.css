@@ -8,3 +8,44 @@ body {
 /* 3. Reproduire les quatre styles du modèle. */
 /* 4. Ajouter un effet :hover. */
 /* 5. Ajouter une flèche au dernier bouton avec ::after. */
+
+
+.boutons{
+    gap:20px;
+    display: flex;
+}
+
+button{
+    font-size: 15px;
+    padding: 10px;
+}
+
+.btn1 {
+    color: rgb(193, 234, 10);
+}
+.btn2{
+    color: red;
+    border-color: blue;
+}
+
+.btn3 {
+    color: rgb(189, 29, 200);
+    border-radius: 100px;
+    background-color: antiquewhite;
+}
+.btn4 {
+    color: rgb(16, 176, 136);
+    background-color: black;
+}
+
+
+.btn3:hover {
+    background-color: black;
+    transition: 0,5;
+    color: rgb(3, 255, 36);
+
+}
+
+.btn4::after{
+    content: "    -->";
+}
