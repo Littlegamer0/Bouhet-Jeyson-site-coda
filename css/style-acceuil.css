@@ -236,11 +236,10 @@ footer a:hover{
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  color: #ffffff;   text-shadow:
-    -1px -1px 0 black,
-     1px -1px 0 rgb(0, 0, 0),
-    -1px  1px 0 rgb(96, 69, 69),
-     1px  1px 0 black;
+    }
+  h1{
+    text-align: center;
+  }
 }
 
     
