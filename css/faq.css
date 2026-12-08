@@ -9,6 +9,8 @@ header {
   color: rgb(5, 5, 5);
   background-color: gray;
   padding: 10px;
+  display: flex;
+  justify-content: space-between;
 
 }
 
@@ -24,13 +26,7 @@ main {
 
 
 
-
-
-
-
-
-
-#menu {
+#menup {
   margin: 10px 10px 10px 10px;
   position: relative;
   overflow: hidden;
@@ -53,7 +49,7 @@ main {
   text-align: center;
 }
 
-#menu ul {
+#menup ul {
   list-style: none;
   padding: 0;
   margin: 0 auto;
@@ -64,12 +60,12 @@ main {
 }
 
 
-#menu li {
+#menup li {
   margin-bottom: 10px;
 
 }
 
-#menu li a {
+#menup li a {
   display: block;
   text-decoration: none;
   color: #faf4f7;
@@ -116,6 +112,36 @@ footer a:hover {
 }
 
 
+/*menu deroulant en haut*/
+
+.entete a {
+  color: white;
+  text-decoration: none;
+}
+
+.entete>a {
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  gap: 10px;
+}
+
+#burger {
+  background: linear-gradient(rgba(109, 98, 98, 0.9), rgba(24, 24, 24, 0.9));
+  padding: 1px 1px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: none;
+  margin: 20px;
+}
+
+
+
+
+
 
 
 
@@ -124,18 +150,18 @@ footer a:hover {
     padding: 40px 16px;
   }
 
-  #menu {
+  #menup {
     margin: 10px;
     padding: 16px;
     border-radius: 14px;
   }
 
-  #menu ul {
+  #menup ul {
     flex-direction: column;
     align-items: stretch;
   }
 
-  #menu li a {
+  #menup li a {
     text-align: center;
   }
 
@@ -152,5 +178,24 @@ footer a:hover {
 
   body {
     background-color: #000000;
+  }
+
+  #burger {
+    display: block;
+  }
+
+  .entete {
+    flex-wrap: wrap;
+  }
+
+  .menu {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .menu.ouverte {
+    display: flex;
+    margin-top: 16px;
   }
 }

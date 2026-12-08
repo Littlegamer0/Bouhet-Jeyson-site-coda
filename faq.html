@@ -1,40 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="css/faq.css">
+    <script src="./js/site.js" defer></script>
 </head>
+
 <body>
-    <header>
+    <header class="entete">
         <h1>FAQ</h1>
+        <button id="burger" type="button" aria-controls="menu" aria-expanded="false">☰ Menu</button>
+        <nav id="menu" class="menu">
+            <a href="index.html">Accueil</a>
+            <a href="silver-wolf.html">Silver Wolf</a>
+            <a href="sparxie.html">Sparxie</a>
+            <a href="aha.html">Aha</a>
+            <a href="faq.html">FAQ</a>
+        </nav>
     </header>
     <main>
-        <details>
+        <details id="menup">
             <summary>Pourquoi avoir choisis ce thème ?</summary>
             <ul>
                 <li>J'ai choisis ce thème car j'aime beaucoup ce jeux video.</li>
             </ul>
         </details>
-        <details>
+        <details id="menup">
             <summary>Pourquoi n'avoir pas choisis une autre voie ?</summary>
-                <ul>
-                    <li>
-                        J'aime beaucoup la voie de l'Allégresse qui représente la voix du foux masqué, cette voie aporte le sourire et la joie.
-                    </li>
-                </ul>                
+            <ul>
+                <li>
+                    J'aime beaucoup la voie de l'Allégresse qui représente la voix du foux masqué, cette voie aporte le
+                    sourire et la joie.
+                </li>
+            </ul>
         </details>
-        <details>
+        <details id="menup">
             <summary>Combien de temps a pris a faire le site ?</summary>
             <ul>
                 <li>
-                    J'ai pris beaucoup de temps car je suis débutant dans le html et css, cela m'a pris au moin 2 semaine.
+                    J'ai pris beaucoup de temps car je suis débutant dans le html et css, cela m'a pris au moin 2
+                    semaine.
                 </li>
             </ul>
         </details>
 
-        <nav id="menu">
+        <nav id="menup">
             <h3>Menu</h3>
             <ul>
                 <li><a href="index.html">Accueil</a></li>
@@ -51,4 +64,5 @@
         <a href="tel:+3316544798452">numéro : +33 1 65 44 79 84 52</a>
     </footer>
 </body>
+
 </html>
