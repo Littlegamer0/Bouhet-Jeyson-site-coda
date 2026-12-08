@@ -1,6 +1,4 @@
-*{
-  transition: all 1s ease;
-}
+
 /*-- sert pour le banderol */
 body {
   margin: 0;
@@ -253,12 +251,13 @@ footer a:hover {
 /*body light modif*/
 
 body.light header {
-  background-image: linear-gradient(rgba(3, 3, 3, 0.35), rgba(0, 0, 0, 0.35)), url("../img/mode-daltonien.png");
+  background-image:   url("../img/mode-daltonien.png");
 
 }
 
 body.light main {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)), url("../img/mode-sombre.png");
+  background-image:   url("../img/mode-sombre.png");
+ 
 }
 
 
