@@ -20,6 +20,11 @@ body>header {
 
 }
 
+body>h1 {
+  font-size: 2.2rem;
+  margin: 10px 0 20px;
+}
+
 /*main ----------------------------------------------------------------------------------*/
 main {
   background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../img/sparxie-fond.png");
@@ -296,7 +301,7 @@ footer a:hover {
   .menu.ouverte {
     display: flex;
     margin-top: 16px;
-    text-align: center;
+  
   }
 
 }
