@@ -257,10 +257,17 @@ body.light header {
 
 body.light main {
   background-image:   url("../img/mode-sombre.png");
- 
+  
 }
 
-
+#theme{
+  background: linear-gradient(rgba(83, 2, 2, 0.5), rgba(220, 14, 14, 0.5));
+  padding: 10px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5%;
+}
 
 
 
@@ -315,6 +322,11 @@ body.light main {
   .menu.ouverte {
     display: flex;
     margin-top: 16px;
+  }
+  #theme{
+    position: relative;
+    bottom: 50px;
+    right: 200px
   }
 
 }
