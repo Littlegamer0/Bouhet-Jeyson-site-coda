@@ -29,6 +29,7 @@ body > header {
 
 body > h1 { font-size: 2.2rem; margin: 10px 0 20px; }
 
+
 .perso  {display: inline-flex;}
 main {
 margin: 0;
@@ -220,6 +221,46 @@ footer a:hover{
   transform: translateX(5px);  
 }
 
+
+
+.menup {
+    display: flex;
+    gap: 20px;
+}
+
+#burger {
+    background: #DDF849;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: none;
+}
+
+.entete a {
+    color: white;
+    text-decoration: none;
+}
+
+.entete>a {
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 @media (max-width: 767px) {
   body > header {
     flex-direction: column;
@@ -247,6 +288,7 @@ footer a:hover{
   #menu li a {
     text-align: center;
   }
+  
 
 }
 
