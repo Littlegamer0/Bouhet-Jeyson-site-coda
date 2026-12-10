@@ -77,7 +77,7 @@ main {
 }
 
 
-#menu li a:hover {
+#menup li a:hover {
   background-color: rgba(245, 208, 169, 0.25);
   color: #ffffff;
   transform: translateX(5px);
