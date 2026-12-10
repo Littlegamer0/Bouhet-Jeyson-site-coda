@@ -69,7 +69,7 @@ if (document.querySelector(".Nom")) {
 }
 
 const selc = document.querySelector(".choix");
-const picture =document.querySelector("#relic");
+const picture = document.querySelector("#relic");
 
 let relic = "";
 let cone = "";
@@ -79,40 +79,42 @@ function Initrelic() {
 
     if (personnage.textContent == "Silver Wolf") {
         relic = "img-relic/illustre-magical-girl.png";
-        cone = "img-relic/Lushaka.png";
+        cone = "img-relic/sw-cone.png";
     } else if (personnage.textContent == "Sparxie") {
         relic = "img-relic/illustre-magical-girl.png";
-        cone ="";
+        cone = "img-relic/sparxie-cone.png";
     } else if (personnage.textContent == "Aha") {
         relic = "img-relic/actrice-des-songes.png";
-        cone ="";
+        cone = "img-relic/aha-cone.png";
 
     }
 
 }
 function updateRelic() {
-    if (selc.value == "relic" ) {
-    picture.src = relic;
-  } else if (selc.value == "cone") {
-    picture.src = cone;
-  }
+    if (selc.value == "relic") {
+        picture.src = relic;
+    } else if (selc.value == "cone") {
+        picture.src = cone;
+    }
 }
 if (document.querySelector(".Nom")) {
     Initrelic()
     if (selc) {
         selc.addEventListener("click", () => {
-        console.log("a");
-        if (personnage.textContent == "Silver Wolf") {
-        relic = "img-relic/illustre-magical-girl.png";
-        cone = "img-relic/Lushaka.png";
-    } else if (personnage.textContent == "Sparxie") {
-        relic = "img-relic/illustre-magical-girl.png";
-        cone ="";
-    } else if (personnage.textContent == "Aha") {
-        relic = "img-relic/actrice-des-songes.png";
-        cone ="";
+            console.log("a");
+            if (personnage.textContent == "Silver Wolf") {
+                relic = "img-relic/illustre-magical-girl.png";
+                cone = "img-relic/sw-cone.png";
+            } else if (personnage.textContent == "Sparxie") {
+                relic = "img-relic/illustre-magical-girl.png";
+                cone = "img-relic/sparxie-cone.png";
+            } else if (personnage.textContent == "Aha") {
+                relic = "img-relic/actrice-des-songes.png";
+                cone = "img-relic/aha-cone.png";
 
-    }updateRelic()})
+            }
+            updateRelic();
+        })
     }
 }
 

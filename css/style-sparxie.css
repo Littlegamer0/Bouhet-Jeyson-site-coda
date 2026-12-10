@@ -11,7 +11,7 @@ body>header {
   background-size: cover;
   background-repeat: no-repeat;
   justify-content: space-between;
-  padding: 50px 6%;
+  padding: 50px 50px;
   gap: 10px;
   flex-wrap: wrap;
   display: flex;
@@ -89,7 +89,7 @@ header img:hover{
 }
 .slider { max-width: 800px; margin: auto; }
 .slider img {
-  width: 100%; aspect-ratio: 16 / 9;
+  width: 200px; aspect-ratio: 16 / 9;
   object-fit: cover; border-radius: 30px;
 }
 button {
@@ -127,9 +127,13 @@ button {
   color: #c187aa;
 }
 
-#equipement h2 {
-  text-align: center;
+.relic{ max-width: 800px; margin: auto; }
+.relic img {
+  width: 100px; ;
+  border-radius: 30px;
+  margin: 10px;
 }
+
 
 #equipes {
   margin: 10px 10px 10px 10px;
@@ -260,12 +264,12 @@ footer a:hover {
 
 #burger {
   background: linear-gradient(rgba(255, 0, 0, 0.9), rgba(220, 14, 14, 0.9));
-  padding: 1px 1px ;
   border: none;
   border-radius: 6px;
   cursor: pointer;
   display: none;
   margin : 30px;
+  padding: 10px 15px;
 }
 
 

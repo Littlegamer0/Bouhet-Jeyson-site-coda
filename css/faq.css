@@ -130,12 +130,12 @@ footer a:hover {
 
 #burger {
   background: linear-gradient(rgba(109, 98, 98, 0.9), rgba(24, 24, 24, 0.9));
-  padding: 1px 1px;
   border: none;
   border-radius: 6px;
   cursor: pointer;
   display: none;
   margin: 20px;
+  padding: 10px 15px;
 }
 
 
