@@ -283,7 +283,7 @@ body.light main {
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 20px 6%;
+    padding: 1px 6%;
   }
 
   body>header h1 {
@@ -325,10 +325,6 @@ body.light main {
     display: flex;
     margin-top: 16px;
   }
-  #theme{
-    position: relative;
-    bottom: 50px;
-    right: 200px
-  }
+  
 
 }
