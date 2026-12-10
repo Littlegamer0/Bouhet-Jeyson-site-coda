@@ -13,27 +13,56 @@ localStorage.setItem("theme");
 
 
 
-const photo = document.querySelector("#photo");
-const images = ["img-capacite/star-rail-sw999-atk1.gif", "img-capacite/silver-wolf-silver-wolf-lvl-999-atk2.gif", "/img-capacite/silver-wolf-lvl-999-allehors999.gif","img-capacite/silver-wolf-honkai-star-rail-ult.gif","img-capacite/silver-wolf-silver-wolf-lvl-999-allehere.gif"];
-const description = ["Montagne", "Mer", "Forêt"];
-let index = 0;
+
 
 const prevbtn = document.querySelector("#precedent");
 const nextbtn = document.querySelector("#suivant");
 
-if (prevbtn &&nextbtn)
-prevbtn.addEventListener("click", () => {
-    index = (index - 1) < 0 ? (images.length - 1) : index - 1;
-    UpdateImage(index);
-});
-nextbtn.addEventListener("click", () => {
-    index = (index + 1) === images.length ? 0 : index + 1;
-    UpdateImage(index);
-});
+
+
+
+
+
+
+let images = []
+function Inittableau(){
+    const personnage = document.querySelector(".Nom");
+    
+    if (personnage.textContent == "Silver Wolf"){
+         images = ["img-capacite/star-rail-sw999-atk1.gif", "img-capacite/silver-wolf-silver-wolf-lvl-999-atk2.gif", "/img-capacite/silver-wolf-lvl-999-allehors999.gif","img-capacite/silver-wolf-honkai-star-rail-ult.gif","img-capacite/silver-wolf-silver-wolf-lvl-999-allehere.gif"];
+    } else if (personnage.textContent == "Sparxie"){
+         images = ["img-capacite/sparxie-skill-issue.gif", "img-capacite/sparxie-compétence.gif", "img-capacite/sparxie-honkai-spin.gif","img-capacite/sparkle-sparxie-ult.gif"];
+    }
+    
+    
+    
+}
+
+const photo = document.querySelector("#photo");
+const description = ["Montagne", "Mer", "Forêt"];
+let index = 0;
+
+
+
 
 function UpdateImage() {
     photo.src = images[index];
     photo.alt = description[index];
+}
+
+
+if (document.querySelector(".Nom")){
+    Inittableau()
+
+    if (prevbtn &&nextbtn){
+    prevbtn.addEventListener("click", () => {
+        index = (index - 1) < 0 ? (images.length - 1) : index - 1;
+        UpdateImage(index);
+    });
+    nextbtn.addEventListener("click", () => {
+        index = (index + 1) === images.length ? 0 : index + 1;
+        UpdateImage(index);
+    });}
 }
 
 
