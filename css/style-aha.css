@@ -82,6 +82,23 @@ header img:hover{
 
 }
 
+.slider { max-width: 800px; margin: auto; }
+.slider img {
+  width: 100%; aspect-ratio: 16 / 9;
+  object-fit: cover; border-radius: 30px;
+}
+button {
+    background: #8b0fc5;
+    border: 1px solid #111;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    padding: 5px;
+    margin: 10px;
+    gap: 20px;
+}
+
+
 #equipement {
   margin: 10px 10px 10px 10px;
   position: relative;

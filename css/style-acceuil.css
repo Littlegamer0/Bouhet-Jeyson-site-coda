@@ -15,7 +15,7 @@ body>header {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 50px 6%;
+  padding: 5px 6%;
   background-color: var(--noir);
   background-image: linear-gradient(rgba(3, 3, 3, 0.35), rgba(0, 0, 0, 0.35)), url("../img/banderol.jpg");
   background-size: cover;

@@ -32,6 +32,8 @@ function Inittableau(){
          images = ["img-capacite/star-rail-sw999-atk1.gif", "img-capacite/silver-wolf-silver-wolf-lvl-999-atk2.gif", "/img-capacite/silver-wolf-lvl-999-allehors999.gif","img-capacite/silver-wolf-honkai-star-rail-ult.gif","img-capacite/silver-wolf-silver-wolf-lvl-999-allehere.gif"];
     } else if (personnage.textContent == "Sparxie"){
          images = ["img-capacite/sparxie-skill-issue.gif", "img-capacite/sparxie-compétence.gif", "img-capacite/sparxie-honkai-spin.gif","img-capacite/sparkle-sparxie-ult.gif"];
+    } else if (personnage.textContent == "Aha"){
+         images = ["img-capacite/aha-atk.webp ", "img-capacite/aha-comp.webp", "img-capacite/aha-ult.webp"];
     }
     
     
