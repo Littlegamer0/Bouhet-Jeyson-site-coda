@@ -1,12 +1,13 @@
 const burger = document.querySelector("#burger");
 const menu = document.querySelector("#menu");
 const bouton = document.querySelector("#theme");
-if (burger){
-burger.addEventListener("click", () => menu.classList.toggle("ouverte"));
+const personnage = document.querySelector(".Nom");
+if (burger) {
+    burger.addEventListener("click", () => menu.classList.toggle("ouverte"));
 }
-if (bouton){
-bouton.addEventListener("click", () => document.body.classList.toggle("light"));
-localStorage.setItem("theme");
+if (bouton) {
+    bouton.addEventListener("click", () => document.body.classList.toggle("light"));
+    localStorage.setItem("theme");
 
 }
 
@@ -25,19 +26,18 @@ const nextbtn = document.querySelector("#suivant");
 
 
 let images = []
-function Inittableau(){
-    const personnage = document.querySelector(".Nom");
-    
-    if (personnage.textContent == "Silver Wolf"){
-         images = ["img-capacite/star-rail-sw999-atk1.gif", "img-capacite/silver-wolf-silver-wolf-lvl-999-atk2.gif", "/img-capacite/silver-wolf-lvl-999-allehors999.gif","img-capacite/silver-wolf-honkai-star-rail-ult.gif","img-capacite/silver-wolf-silver-wolf-lvl-999-allehere.gif"];
-    } else if (personnage.textContent == "Sparxie"){
-         images = ["img-capacite/sparxie-skill-issue.gif", "img-capacite/sparxie-compétence.gif", "img-capacite/sparxie-honkai-spin.gif","img-capacite/sparkle-sparxie-ult.gif"];
-    } else if (personnage.textContent == "Aha"){
-         images = ["img-capacite/aha-atk.webp ", "img-capacite/aha-comp.webp", "img-capacite/aha-ult.webp"];
+function Inittableau() {
+
+    if (personnage.textContent == "Silver Wolf") {
+        images = ["img-capacite/star-rail-sw999-atk1.gif", "img-capacite/silver-wolf-silver-wolf-lvl-999-atk2.gif", "/img-capacite/silver-wolf-lvl-999-allehors999.gif", "img-capacite/silver-wolf-honkai-star-rail-ult.gif", "img-capacite/silver-wolf-silver-wolf-lvl-999-allehere.gif"];
+    } else if (personnage.textContent == "Sparxie") {
+        images = ["img-capacite/sparxie-skill-issue.gif", "img-capacite/sparxie-compétence.gif", "img-capacite/sparxie-honkai-spin.gif", "img-capacite/sparkle-sparxie-ult.gif"];
+    } else if (personnage.textContent == "Aha") {
+        images = ["img-capacite/aha-atk.webp ", "img-capacite/aha-comp.webp", "img-capacite/aha-ult.webp"];
     }
-    
-    
-    
+
+
+
 }
 
 const photo = document.querySelector("#photo");
@@ -53,24 +53,68 @@ function UpdateImage() {
 }
 
 
-if (document.querySelector(".Nom")){
+if (document.querySelector(".Nom")) {
     Inittableau()
 
-    if (prevbtn &&nextbtn){
-    prevbtn.addEventListener("click", () => {
-        index = (index - 1) < 0 ? (images.length - 1) : index - 1;
-        UpdateImage(index);
-    });
-    nextbtn.addEventListener("click", () => {
-        index = (index + 1) === images.length ? 0 : index + 1;
-        UpdateImage(index);
-    });}
+    if (prevbtn && nextbtn) {
+        prevbtn.addEventListener("click", () => {
+            index = (index - 1) < 0 ? (images.length - 1) : index - 1;
+            UpdateImage(index);
+        });
+        nextbtn.addEventListener("click", () => {
+            index = (index + 1) === images.length ? 0 : index + 1;
+            UpdateImage(index);
+        });
+    }
 }
 
+const selc = document.querySelector(".choix");
+const picture =document.querySelector("#relic");
+
+let relic = "";
+let cone = "";
 
 
+function Initrelic() {
 
+    if (personnage.textContent == "Silver Wolf") {
+        relic = "img-relic/illustre-magical-girl.png";
+        cone = "img-relic/Lushaka.png";
+    } else if (personnage.textContent == "Sparxie") {
+        relic = "img-relic/illustre-magical-girl.png";
+        cone ="";
+    } else if (personnage.textContent == "Aha") {
+        relic = "img-relic/actrice-des-songes.png";
+        cone ="";
 
+    }
+
+}
+function updateRelic() {
+    if (selc.value == "relic" ) {
+    picture.src = relic;
+  } else if (selc.value == "cone") {
+    picture.src = cone;
+  }
+}
+if (document.querySelector(".Nom")) {
+    Initrelic()
+    if (selc) {
+        selc.addEventListener("click", () => {
+        console.log("a");
+        if (personnage.textContent == "Silver Wolf") {
+        relic = "img-relic/illustre-magical-girl.png";
+        cone = "img-relic/Lushaka.png";
+    } else if (personnage.textContent == "Sparxie") {
+        relic = "img-relic/illustre-magical-girl.png";
+        cone ="";
+    } else if (personnage.textContent == "Aha") {
+        relic = "img-relic/actrice-des-songes.png";
+        cone ="";
+
+    }updateRelic()})
+    }
+}
 
 
 

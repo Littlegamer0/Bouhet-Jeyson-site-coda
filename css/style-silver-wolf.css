@@ -91,7 +91,7 @@ header img:hover{
 /*mode slider pour le dérouler des capa*/
 .slider { max-width: 800px; margin: auto; }
 .slider img {
-  width: 100%; aspect-ratio: 16 / 9;
+  width: 200px; aspect-ratio: 16 / 9;
   object-fit: cover; border-radius: 30px;
 }
 button {
@@ -140,11 +140,12 @@ button {
   text-align: center;
 }
 
-
-#choix:focus-visible {
-  outline: 2px solid rgb(228, 29, 29);
+.relic{ max-width: 800px; margin: auto; }
+.relic img {
+  width: 100px; ;
+  border-radius: 30px;
+  margin: 10px;
 }
-
 
 #equipe {
   margin: 10px 10px 10px 10px;
