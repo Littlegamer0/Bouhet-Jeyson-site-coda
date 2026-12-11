@@ -146,7 +146,8 @@ button {
 
   color: #c187aa;
   text-align: center;
-
+  flex-direction: column;
+  display: flex;
 }
 
 

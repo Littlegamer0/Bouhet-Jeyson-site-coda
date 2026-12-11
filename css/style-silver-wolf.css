@@ -48,6 +48,7 @@ header img:hover {
   overflow: hidden;
   border-radius: 18px;
   padding: 25px;
+
   border: 1px solid rgba(41, 38, 141, 0.35);
   box-shadow:
     0 8px 25px rgba(4, 226, 204, 0.922),

@@ -145,7 +145,8 @@ button {
 
   color: #ededed;
   text-align: center;
-
+  flex-direction: column;
+  display: flex;
 }
 
 
