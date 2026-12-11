@@ -41,7 +41,7 @@ function Inittableau() {
 }
 
 const photo = document.querySelector("#photo");
-const description = ["Attaque normal", "compétence", "attaque elation","ult"];
+const description = ["Attaque normal", "compétence", "attaque elation", "ult"];
 let index = 0;
 
 
