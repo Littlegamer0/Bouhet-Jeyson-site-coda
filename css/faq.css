@@ -32,14 +32,6 @@ main {
   overflow: hidden;
   border-radius: 18px;
   padding: 25px;
-  radial-gradient(ellipse at 50% 120%,
-    rgba(255, 91, 35, 0.35),
-    transparent 65%),
-  radial-gradient(circle at 85% 15%,
-    rgba(180, 25, 55, 0.4),
-    transparent 45%);
-
-
   border: 1px solid rgba(51, 48, 133, 0.35);
   box-shadow:
     0 8px 25px rgba(192, 251, 0, 0.922),
