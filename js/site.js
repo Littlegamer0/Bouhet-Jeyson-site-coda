@@ -33,7 +33,7 @@ function Inittableau() {
     } else if (personnage.textContent == "Sparxie") {
         images = ["img-capacite/sparxie-skill-issue.gif", "img-capacite/sparxie-compétence.gif", "img-capacite/sparxie-honkai-spin.gif", "img-capacite/sparkle-sparxie-ult.gif"];
     } else if (personnage.textContent == "Aha") {
-        images = ["img-capacite/aha-atk.webp ", "img-capacite/aha-comp.webp", "img-capacite/aha-ult.webp"];
+        images = ["img-capacite/aha-atk.webp ", "img-capacite/aha-comp.webp", "img-capacite/aha-ult.webp", "img-capacite/aha-atk.webp ", "img-capacite/aha-comp.webp" ];
     }
 
 
