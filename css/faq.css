@@ -26,7 +26,7 @@ main {
 
 
 
-#menup {
+.menup {
   margin: 10px 10px 10px 10px;
   position: relative;
   overflow: hidden;
@@ -49,7 +49,7 @@ main {
   text-align: center;
 }
 
-#menup ul {
+.menup ul {
   list-style: none;
   padding: 0;
   margin: 0 auto;
@@ -60,12 +60,12 @@ main {
 }
 
 
-#menup li {
+.menup li {
   margin-bottom: 10px;
 
 }
 
-#menup li a {
+.menup li a {
   display: block;
   text-decoration: none;
   color: #faf4f7;

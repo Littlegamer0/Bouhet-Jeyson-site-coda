@@ -165,6 +165,21 @@ button {
 
 }
 
+
+
+.team {
+  max-width: 800px;
+  margin: auto;
+}
+
+.team img {
+  width: 50%auto;
+  ;
+  border-radius: 30px;
+  margin: 10px;
+}
+
+
 /*menu ------------------------------------------------------------------------------*/
 #menup {
   margin: 10px 10px 10px 10px;
@@ -331,4 +346,8 @@ footer a:hover {
 
   }
 
+  .team img {
+    width: 500px;
+
+  }
 }

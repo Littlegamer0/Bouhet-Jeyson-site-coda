@@ -181,11 +181,23 @@ button {
 
   color: #06cbed;
   text-align: center;
+  flex-direction: column;
+  display: flex;
 }
 
 
 
+.team {
+  max-width: 800px;
+  margin: auto;
+}
 
+.team img {
+  width: 50%auto;
+  ;
+  border-radius: 30px;
+  margin: 10px;
+}
 
 
 
@@ -375,6 +387,10 @@ footer a:hover {
 
   }
 
+  .team img{
+    width: 500px;
+   
+  }
 
 
 

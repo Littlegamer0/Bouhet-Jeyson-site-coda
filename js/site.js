@@ -119,6 +119,56 @@ if (document.querySelector(".Nom")) {
 }
 
 
+const slecs = document.querySelector(".choie");
+const teamrecup = document.querySelector("#team");
+
+let premium = "";
+let f2p = "";
+
+
+function InitTeam() {
+
+    if (personnage.textContent == "Silver Wolf") {
+        premium = "team-img/team-sw-premium.png";
+        f2p = "team-img/team-sw-f2p.png";
+    } else if (personnage.textContent == "Sparxie") {
+        premium = "team-img/team-sparxie-premium.png";
+        f2p = "team-img/team-sparxie-f2p.png";
+    } else if (personnage.textContent == "Aha") {
+        premium = "team-img/team-aha-premium.png";
+        f2p = "team-img/team-aha-f2p.png";
+
+    }
+
+}
+function updateTeam() {
+    if (slecs.value == "premium") {
+        teamrecup.src = premium;
+    } else if (slecs.value == "f2p") {
+        teamrecup.src = f2p;
+    }
+}
+if (document.querySelector(".Nom")) {
+    InitTeam()
+    if (slecs) {
+        slecs.addEventListener("click", () => {
+            console.log("a");
+            if (personnage.textContent == "Silver Wolf") {
+                premium = "team-img/team-sw-premium.png";
+                f2p = "team-img/team-sw-f2p.png";
+            } else if (personnage.textContent == "Sparxie") {
+                premium = "team-img/team-sparxie-premium.png";
+                f2p = "team-img/team-sparxie-f2p.png";
+            } else if (personnage.textContent == "Aha") {
+                premium = "team-img/team-aha-premium.png";
+                f2p = "team-img/team-aha-f2p.png";
+
+            }
+            updateTeam();
+        })
+    }
+}
+
 
 
 
