@@ -84,15 +84,22 @@ header img:hover {
 
 .slider {
   max-width: 800px;
-  margin: auto;
 }
 
 .slider img {
-  width: 200px;
-  aspect-ratio: 16 / 9;
+  width: 500px;
   object-fit: cover;
   border-radius: 30px;
+  margin-left: auto;
+  align-items: center;
+  gap: 14px;
+  display: flex;
 }
+.slider img:hover{
+  transform: scale(2.3);
+  transition: all 1s ease;
+}
+
 
 button {
   background: #8b0fc5;
@@ -104,7 +111,6 @@ button {
   margin: 10px;
   gap: 20px;
 }
-
 
 #equipement {
   margin: 10px 10px 10px 10px;
@@ -350,4 +356,11 @@ footer a:hover {
     width: 500px;
 
   }
+  .slider img:hover{
+    transform: none;
+  }
+  .slider img{
+    width: 200px;
+  }
+  
 }
